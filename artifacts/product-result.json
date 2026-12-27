@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "python3",
+    "artifacts/product_check.py"
+  ],
+  "exit_code": 0,
+  "seconds": 0.432,
+  "stdout": "[{\"LD\": 4, \"VC\": 4, \"concepts\": 16, \"domain\": 22, \"n1\": 4, \"n2\": 4}, {\"LD\": 5, \"VC\": 4, \"concepts\": 32, \"domain\": 48, \"n1\": 4, \"n2\": 8}]\nFULL_PRODUCT_DIMENSIONS_PASS\n",
+  "stderr": ""
+}

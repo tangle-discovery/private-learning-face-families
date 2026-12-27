@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "python3",
+    "artifacts/parallel_check.py"
+  ],
+  "exit_code": 0,
+  "seconds": 0.062,
+  "stdout": "[{\"binary_key_entropy_lower_bound_bits\": 4, \"block_size\": 4, \"blocks_per_class\": 4, \"blocks_sha256\": \"234a606153b697401be6b78483b282980fd6d81cda1af043e55a283ce0c0da1c\", \"coatoms\": 16, \"parallel_classes\": 4, \"points\": 16, \"r\": 2}, {\"binary_key_entropy_lower_bound_bits\": 9, \"block_size\": 9, \"blocks_per_class\": 9, \"blocks_sha256\": \"8d3a692e2b9c89ed0d8d9b53e93af872d4d21c66d46acce16661562ed159ae05\", \"coatoms\": 36, \"parallel_classes\": 4, \"points\": 81, \"r\": 3}]\nPARALLEL_KEY_ENTROPY_CHECKS_PASS\n",
+  "stderr": ""
+}

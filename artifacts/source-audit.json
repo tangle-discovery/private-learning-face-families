@@ -1,0 +1,259 @@
+[
+  {
+    "id": "0803.0924",
+    "url": "https://arxiv.org/pdf/0803.0924",
+    "bytes": 747858,
+    "sha256": "c19955522667a0ce2d30169987b4822fa1863a661ac5eb76680d9e27967a2db2"
+  },
+  {
+    "id": "1412.0776",
+    "url": "https://arxiv.org/pdf/1412.0776",
+    "bytes": 260901,
+    "sha256": "73e64b54ba33f551df58a06dbe0d6fa4db3cec4514324f8af84c83db1aea4b6e"
+  },
+  {
+    "id": "1806.00949",
+    "url": "https://arxiv.org/pdf/1806.00949",
+    "bytes": 908312,
+    "sha256": "01ccee7b09ba59d648dec1ce60bf7e775265a6436b3ca132834709c712f43805"
+  },
+  {
+    "id": "1806.08664",
+    "url": "https://arxiv.org/pdf/1806.08664",
+    "bytes": 616635,
+    "sha256": "655276418b939b8e3c5307241caf27444fa8a40eecddbc11201af0d5e598493a"
+  },
+  {
+    "id": "2003.00563",
+    "url": "https://arxiv.org/pdf/2003.00563",
+    "bytes": 589136,
+    "sha256": "86e6d819aa1bb4800161dedf3b03345c74b1bf3d5a6952d019a5e373ed57debb"
+  },
+  {
+    "id": "2012.03893",
+    "url": "https://arxiv.org/pdf/2012.03893",
+    "bytes": 946891,
+    "sha256": "190f65b30e03e60f4259ed39b82f76bf4bd511d7216b8be49a67e28ebddadcf1"
+  },
+  {
+    "id": "2208.03273",
+    "url": "https://arxiv.org/pdf/2208.03273",
+    "bytes": 647025,
+    "sha256": "e44113872f15200be5c03a5a6bb055c84db1fa1d1423ce8eb024516649ebbd5c"
+  },
+  {
+    "id": "2210.00730",
+    "url": "https://arxiv.org/pdf/2210.00730",
+    "bytes": 496720,
+    "sha256": "4f4007be55ae5e6c2a956329e8cc46ed33befe0b2e01ccbf4b81cd125bf8d255"
+  },
+  {
+    "id": "2308.14529",
+    "url": "https://arxiv.org/pdf/2308.14529",
+    "bytes": 191496,
+    "sha256": "d85c3f28efe3a0641ce510434c81500ce6e0cba08995bda7831e577f2d7d410b"
+  },
+  {
+    "id": "2505.06581",
+    "url": "https://arxiv.org/pdf/2505.06581",
+    "bytes": 683069,
+    "sha256": "177ccd340dc0a7f7557738c9ab62e634ea2e3f596ce22821fac93f1fb0ddf7ef"
+  },
+  {
+    "id": "2507.11685",
+    "url": "https://arxiv.org/pdf/2507.11685",
+    "bytes": 753363,
+    "sha256": "cd0b3d116170c9911e84ce41486ee658e5928dca6441d4f0ad4b767642662a75"
+  },
+  {
+    "id": "2510.00076",
+    "url": "https://arxiv.org/pdf/2510.00076",
+    "bytes": 553073,
+    "sha256": "15caafc94fe187aa9a33ede9ca68dceb755321777a7901f001d8a6f7f979a7c9"
+  },
+  {
+    "id": "2610.05102",
+    "url": "https://arxiv.org/pdf/2610.05102",
+    "bytes": 643262,
+    "sha256": "f4fce90fc1eebeb643eea6a9e1778f8fc9237e06f6ee4d980b188d26594d0a0f"
+  },
+  {
+    "id": "2610.06822",
+    "url": "https://arxiv.org/pdf/2610.06822",
+    "bytes": 631398,
+    "sha256": "f0c6280ee351045c1ba5e8c8370bd8ff9f1aa1ca6928b2f4c46be733ae4ffcd8"
+  },
+  {
+    "id": "2610.20657",
+    "url": "https://arxiv.org/pdf/2610.20657",
+    "bytes": 494039,
+    "sha256": "abc5daab3cdc6755288c45c0542d3cdbc6979123e19e58ad1d9d00d1e7a9e9de"
+  },
+  {
+    "id": "2610.23160",
+    "url": "https://arxiv.org/pdf/2610.23160",
+    "bytes": 421721,
+    "sha256": "8a318523404d824834a9d9aa7ac6b9018d374df1def5190eb89068455a3e596e"
+  },
+  {
+    "id": "2610.32853",
+    "url": "https://arxiv.org/pdf/2610.32853",
+    "bytes": 443749,
+    "sha256": "5544b7d57e53a1b5b42d30c0d8b980485d1b1cc22057513889d5388dfaeedaeb"
+  },
+  {
+    "id": "2610.41980",
+    "url": "https://arxiv.org/pdf/2610.41980",
+    "bytes": 692943,
+    "sha256": "2ab89ea6ebedaf905a1e6bf77fb3f0abaa77f22b93cca7bd382b588cbdddbef1"
+  },
+  {
+    "id": "2611.00797",
+    "url": "https://arxiv.org/pdf/2611.00797",
+    "bytes": 492011,
+    "sha256": "ef1c46d52e498b36ab3ac28296d9b8b655dd5fb9b9fa96e59bdde7a9d86babbb"
+  },
+  {
+    "id": "2611.10408",
+    "url": "https://arxiv.org/pdf/2611.10408",
+    "bytes": 2209912,
+    "sha256": "6be787f9077d8ca5cbcac475290635ad9c2b4ff82b8f876410cf9b4bb9932223"
+  },
+  {
+    "id": "2611.26721",
+    "url": "https://arxiv.org/pdf/2611.26721",
+    "bytes": 326403,
+    "sha256": "ccc758349cea82850379df0cc757b60c28a267dbfde4a20670855b082c7ae157"
+  },
+  {
+    "id": "2611.27946",
+    "url": "https://arxiv.org/pdf/2611.27946",
+    "bytes": 621900,
+    "sha256": "53a7424f74e036c0b89f1e8c7e89a6f7ebf320b9d99044819a01d096f6047d91"
+  },
+  {
+    "id": "2611.39890v1",
+    "url": "https://arxiv.org/pdf/2611.39890v1",
+    "bytes": 410948,
+    "sha256": "9678fbe1dae61dc92e281fb7cc989de76ce1203dd218c561c38cc77a49331340"
+  },
+  {
+    "id": "2611.39890v2",
+    "url": "https://arxiv.org/pdf/2611.39890v2",
+    "bytes": 535001,
+    "sha256": "bcbfd8b4febe853a5c234ad61f8262e461b19fc311f1aaa8f093f3b767190843"
+  },
+  {
+    "id": "2612.17912",
+    "url": "https://arxiv.org/pdf/2612.17912",
+    "bytes": 368486,
+    "sha256": "b5b2c95673d8797258f53fdec6e6c74482bcd256d468e24218804ef4166ce498"
+  },
+  {
+    "id": "Orythmea_Private_Covers",
+    "url": "https://zenodo.org/api/records/24195812/files/Orythmea_Private_Covers.pdf/content",
+    "bytes": 486118,
+    "sha256": "a149bfe093332454d26f7612452f1c50fa56a52ec57619b7608cc184c21bad4e"
+  },
+  {
+    "id": "nissim26a",
+    "url": "https://proceedings.mlr.press/v336/nissim26a/nissim26a.pdf",
+    "bytes": 241828,
+    "sha256": "da24d2070b1757154ccb6ad8dc7efd6b2f107fd64b117bd6e852bbb2237a92b5"
+  },
+  {
+    "id": "2610.18154",
+    "url": "https://arxiv.org/pdf/2610.18154",
+    "bytes": 1119382,
+    "sha256": "bc50d5e2882091a92ab7c550bea8f34e303ec96f1ff93af4eeb0ed65b781ee9d"
+  },
+  {
+    "id": "2608.13060",
+    "url": "https://arxiv.org/pdf/2608.13060",
+    "bytes": 700102,
+    "sha256": "191ce67a95f77267c194c546d369a4bde389805acc2152693b1932fccd37b7b3"
+  },
+  {
+    "id": "jmlr18-549",
+    "url": "https://jmlr.csail.mit.edu/papers/volume20/18-549/18-549.pdf",
+    "bytes": 463464,
+    "sha256": "006cada21330f0075be2e5927f9df05332e1c7e79851a1aec5dbc3696a91e156"
+  },
+  {
+    "id": "2304.05456",
+    "url": "https://arxiv.org/pdf/2304.05456",
+    "pages": 17,
+    "sha256": "aa4547fb98265f65601ce9c0c615536969e7572e31199b717e70a09f03ee5730"
+  },
+  {
+    "id": "JanuszkiewiczSwiatkowski2003",
+    "url": "https://ems.press/content/serial-article-files/42972",
+    "pages": 29,
+    "sha256": "07e3902e9201f17b78809c4a1ad679e812cc63b2008e9e1ff5a383727fb5f1bb"
+  },
+  {
+    "id": "folner3360",
+    "url": "https://numdam.org/item/10.5802/aif.3360.pdf",
+    "pages": 41,
+    "sha256": "881deeb95c963f264baa42011d70346f30d3827b5c7e43fe6bd704a5ce902f7a"
+  },
+  {
+    "id": "JS2006",
+    "url": "https://www.numdam.org/article/PMIHES_2006__104__1_0.pdf",
+    "pages": 85,
+    "sha256": "2a1a5fdc89d37205977443f3d42956910327025e96e978f868c21f832751ca11"
+  },
+  {
+    "id": "2607.04014",
+    "url": "https://arxiv.org/pdf/2607.04014",
+    "pages": 56,
+    "bytes": 963185,
+    "sha256": "28d3c43e1afb56376a5ecfc50e02ac034dcc496af03d8a571e105773dc44112a"
+  },
+  {
+    "id": "multiclassbinary2021",
+    "url": "https://papers.nips.cc/paper/2021/file/c1d53b7a97707b5cd1815c8d228d8ef1-Paper.pdf",
+    "pages": 12,
+    "bytes": 335953,
+    "sha256": "79a96bfe3ec0a897f6243bfa2ad211f3c1d136bfa39748a625843f6edc19673e"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2402.14507",
+    "sha256": "730eb452d33f769e065f41426f6531e80b2dcf877d92115336e60e9e9a55a2ee",
+    "bytes": 324520,
+    "pages": 24,
+    "id": "2402.14507",
+    "checked": "2026-12-20",
+    "scope": "Read main results Theorems A-C,E and Corollaries D,F; rational KMS residual nilpotence and the Heisenberg-triangle nilpotent-residual obstruction; not a finite-field or private PAC theorem."
+  },
+  {
+    "file": "zenodo-24977521.pdf",
+    "url": "https://zenodo.org/api/records/24977521/files/Jung_2026_rtd-vcd2-le5.pdf/content",
+    "bytes": 76623,
+    "sha256": "1cd06a735553c0c4a35047baa6c4f7cc3fbfc9ec81192e6a25041f3aed74bd5f"
+  },
+  {
+    "file": "zenodo-25236907.pdf",
+    "url": "https://zenodo.org/api/records/25236907/files/Quadratic-sample-compression.pdf/content",
+    "bytes": 580577,
+    "sha256": "444d5cb2fe325f4733a86743906f3e54372fb2b819b08613e928bf5301d75179"
+  },
+  {
+    "file": "zenodo-25400146.pdf",
+    "url": "https://zenodo.org/api/records/25400146/files/setvc-sample-complexity.pdf/content",
+    "bytes": 310482,
+    "sha256": "d98f236ec3a855ac2301b42af4ced6eb7d91a520e8c0d58926679558763b7a0c"
+  },
+  {
+    "file": "2506.12856.pdf",
+    "url": "https://arxiv.org/pdf/2506.12856",
+    "bytes": 682765,
+    "sha256": "4861a8c42358b24ad5997e4d193da5eebd56e2fb40ec7284099e9d0bb99113e3"
+  },
+  {
+    "file": "alon24a.pdf",
+    "url": "https://proceedings.mlr.press/v247/alon24a/alon24a.pdf",
+    "bytes": 483617,
+    "sha256": "f3c477205ea11d196e0d6945494fa63e48e9adcc49631ed85281e4affc18c6ff"
+  }
+]

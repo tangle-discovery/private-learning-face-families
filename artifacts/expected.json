@@ -1,0 +1,91 @@
+{
+  "decoder": [
+    {
+      "families": 1,
+      "hidden_survivor_cases": 0,
+      "points": 1
+    },
+    {
+      "families": 4,
+      "hidden_survivor_cases": 4,
+      "points": 2
+    },
+    {
+      "families": 44,
+      "hidden_survivor_cases": 342,
+      "points": 3
+    },
+    {
+      "families": 1699,
+      "hidden_survivor_cases": 135128,
+      "points": 4
+    }
+  ],
+  "doily_isomorphism": [
+    14,
+    12,
+    13,
+    5,
+    2,
+    4,
+    3,
+    0,
+    9,
+    11,
+    10,
+    1,
+    6,
+    8,
+    7
+  ],
+  "extension_counts": [
+    {
+      "q": 2,
+      "s3": 94065059,
+      "u3": 14348907
+    },
+    {
+      "q": 3,
+      "s3": 13487078675075706730315778,
+      "u3": 1208925819614629174706176
+    }
+  ],
+  "independent_checks": [
+    {
+      "C": 15,
+      "LD": 2,
+      "VC": 2,
+      "faces": 32,
+      "lines": 15,
+      "points": 15
+    },
+    {
+      "C": 40,
+      "LD": 2,
+      "VC": 2,
+      "faces": 82,
+      "lines": 40,
+      "points": 40
+    }
+  ],
+  "seed_checks": [
+    {
+      "C": 15,
+      "LD": 2,
+      "VC": 2,
+      "faces": 32,
+      "field": 2,
+      "lines": 15,
+      "points": 15
+    },
+    {
+      "C": 40,
+      "LD": 2,
+      "VC": 2,
+      "faces": 82,
+      "field": 3,
+      "lines": 40,
+      "points": 40
+    }
+  ]
+}
